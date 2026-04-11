@@ -47,4 +47,4 @@ const draw = () => {
 
 setInterval(draw, 30)
 
-// source: https://dev.to/javascriptacademy/matrix-raining-code-effect-using-javascript-4hep
+// source: https://dev.to/javascriptacademy/matrix-raining-code-effect-using-javascript-4he

@@ -1,13 +1,10 @@
 html {
     background: black;
-    height: 100%;
-    overflow: hidden;
 }
 
 body {
-    margin: 0;
-    padding: 0;
-    height: 100%;
+  overflow-y: auto;
+  min-height: 100vh; 
 }
 
 .title {
@@ -16,12 +13,14 @@ body {
     text-align: center;
     font-size: 100px;
     margin: 0;
-    padding: 0;
+    padding-bottom: 25px;
 }
 
 .personalphoto {
-    max-width: 25%;
+    max-width: 20%;
+    border: 3px solid limegreen;
     height: auto;
+    margin: 8%;
 }
 
 .smallheader {
@@ -29,23 +28,57 @@ body {
     text-shadow: 1px 3px 5px limegreen;
     font-family: "Paytone One";
     text-align: center;
-    font-size: 40px;
+    font-size: 60px;
     margin: 0;
     padding: 0;
 }
 .subtext {
     color: white;
-    font-family: 'Abadi', sans-serif;
+    background-color: black;
+    border: 2px solid limegreen;
+    font-family: 'arial';
     text-align: center;
-    font-size: 20px;
+    font-size: 15px;
     margin: 0;
-    padding: 0;
+    padding: 2%;
+}
+
+#bio {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+#biotext {
+    padding: auto;
+    margin: 8%;
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  width: 100%;
 }
 
 #Matrix {
-  opacity: 0.75;
+  opacity: 0.5;
   position: fixed;
   top: 0;
   left: 0;
   z-index: -1;
+
+}
+
+.card {
+  max-width: 300px;
+  margin-top: 10%;
+  padding: 2%;
+  text-align: center;
+  font-family: arial;
+  background-color: white;
+}
+
+.description {
+    color: grey;
+}
+.skills_used {
+  font-size: 20px;
 }
