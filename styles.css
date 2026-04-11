@@ -13,14 +13,19 @@ body {
     text-align: center;
     font-size: 100px;
     margin: 0;
-    padding-bottom: 25px;
+}
+
+.contact {
+  color: white;
+  font-family: "Quantico";
+  text-align: center;
 }
 
 .personalphoto {
-    max-width: 20%;
+    max-width: 250px;
     border: 3px solid limegreen;
     height: auto;
-    margin: 8%;
+    margin: 5%;
 }
 
 .smallheader {
@@ -38,7 +43,7 @@ body {
     border: 2px solid limegreen;
     font-family: 'arial';
     text-align: center;
-    font-size: 15px;
+    font-size: 25px;
     margin: 0;
     padding: 2%;
 }
@@ -69,11 +74,17 @@ body {
 
 .card {
   max-width: 300px;
-  margin-top: 10%;
+  margin-top: 5%;
   padding: 2%;
+  flex: 1;
   text-align: center;
   font-family: arial;
   background-color: white;
+  border: 5px solid limegreen;
+}
+
+.cardtitle {
+    font-family: "Quantico";
 }
 
 .description {
@@ -81,4 +92,10 @@ body {
 }
 .skills_used {
   font-size: 20px;
+}
+
+.myProjects {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
 }
